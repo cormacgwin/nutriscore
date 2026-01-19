@@ -1,0 +1,7 @@
+{
+  "name": "NutriScore AI",
+  "description": "A sophisticated health score calculator that analyzes food nutritional data and labels to provide goal-oriented health ratings, scientific explanations, and vitamin education.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
